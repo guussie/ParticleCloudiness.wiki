@@ -12,4 +12,5 @@ We use [www.openweathermaps.org](www.openweathermaps.org) to get the current wea
 
 We create a Webhook with the following details:
 
-![Webhook](https://imgur.com/9l1sIWZ)
+![Webhook](https://i.imgur.com/9l1sIWZ.png)
+
