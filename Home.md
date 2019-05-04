@@ -56,3 +56,5 @@ Create cloudiness.ino. Use the following code:
         delay(1000);                                                        // delay to make sureb there are not too many publish events
         return 1;
     }
+
+It should be possible to simplify this code by using a Moustache template for the json query. Anybody who can help with this, please post in issues. 
