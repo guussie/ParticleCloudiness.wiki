@@ -12,7 +12,7 @@ We use [www.openweathermaps.org](www.openweathermaps.org) to get the current wea
 
 We create a Webhook with the following details:
 
-![Webhook](https://i.imgur.com/JRA8K9f.png)
+![Webhook](https://i.imgur.com/n2EBfkH.png)
 
 The number after id= is the code for the city. In this case Brussels. The code after appid= is the API key you received from [www.openweathermaps.org](www.openweathermaps.org). The city code can also be found through this web site.
 
@@ -56,4 +56,3 @@ Create cloudiness.ino. Use the following code:
         delay(1000);                                                        // delay to make sureb there are not too many publish events
         return 1;
     }
-
