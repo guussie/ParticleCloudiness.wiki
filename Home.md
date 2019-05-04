@@ -55,7 +55,7 @@ Create cloudiness.ino
         
     int getWeather(String command) {
         Particle.publish("sunny");
-        delay(1000);                                                        // delay to make sureb there are not too many publishes
+        delay(1000);                                                        // delay to make sureb there are not too many publish events
         return 1;
     }
 
