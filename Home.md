@@ -23,9 +23,7 @@ For more detailed instructions and ideas relating to Webhooks, you can visit the
 
 Below is the code for a Particle device that will get the weather information through the Webhooks and extract the cloudiness percentage.
 
-Use the following code:
-
-Create cloudiness.ino
+Create cloudiness.ino. Use the following code:
 
     // This application will get the current cloudiness in the location specified in the WebHook in percentage
     // the percentage cliudiness can be called with a function
@@ -58,6 +56,5 @@ Create cloudiness.ino
         delay(1000);                                                        // delay to make sureb there are not too many publish events
         return 1;
     }
-
 
 
