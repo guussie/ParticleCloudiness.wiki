@@ -53,7 +53,7 @@ Create cloudiness.ino
     Particle.publish("Clouds", Clouds, PRIVATE);                            // publish the cloudiness percentage
     clouds = Clouds.toInt();                                                // convert the string to integer
         
-    int getWeather(String command) {
+    int getCloudiness(String command) {
         Particle.publish("sunny");
         delay(1000);                                                        // delay to make sureb there are not too many publish events
         return 1;
