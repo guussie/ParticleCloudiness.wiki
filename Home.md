@@ -47,20 +47,15 @@ Create cloudiness.ino
     
     Weather = data;                                                         // the weather data in json format
     int index1 = Weather.indexOf("all");
-    Clouds = Weather.substring(index1+5, index1+8);                         // extract the cloudiness percentage
+    int index2 = Weather.indexOf("dt");
+    Clouds = Weather.substring(index1+5, index2-3);                         // extract the cloudiness percentage
     
-    String subclouds;
-    subclouds = Clouds.substring(2, 3);                                     // check the last character in the string. if it is } then remove that character 
-        if (Clouds.substring(2, 3) == "}") {
-            Clouds = Weather.substring(index1+5, index1+7);
-        }
-        Particle.publish("Clouds", Clouds, PRIVATE);                            // publish the cloudiness percentage
-        clouds = Clouds.toInt();                                                // convert the string to integer
-    }
-    
+    Particle.publish("Clouds", Clouds, PRIVATE);                            // publish the cloudiness percentage
+    clouds = Clouds.toInt();                                                // convert the string to integer
+        
     int getWeather(String command) {
         Particle.publish("sunny");
-        delay(1000);                                                            // delay to make sureb there are not too many publishes
+        delay(1000);                                                        // delay to make sureb there are not too many publishes
         return 1;
     }
 
